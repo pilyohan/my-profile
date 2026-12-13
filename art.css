@@ -1,0 +1,8 @@
+/* 각 시안에서 그림 부분만 표시 */
+.visual.badge {aspect-ratio:670/675;background-image:url(badge.png);background-size:236.71642% auto;background-position:95.85153% 29.96845%;}
+.visual.cinema {aspect-ratio:732/475;background-image:url(passions.png);background-size:216.66667% auto;background-position:4.44965% 44.68085%;}
+.visual.ai {aspect-ratio:732/475;background-image:url(passions.png);background-size:216.66667% auto;background-position:96.13583% 41.97292%;}
+.visual.career {aspect-ratio:740/855;background-image:url(career.png);background-size:214.18919% auto;background-position:99.28994% 91.24088%;}
+.visual.calendar {aspect-ratio:843/806;background-image:url(calendar.png);background-size:188.13760% auto;background-position:98.65410% 86.02151%;}
+.visual.lock {aspect-ratio:615/850;background-image:url(lock.png);background-size:257.88618% auto;background-position:97.94027% 95.07042%;}
+.visual.crystal {aspect-ratio:737/864;background-image:url(crystal.png);background-size:215.19674% auto;background-position:100.00000% 100.00000%;}

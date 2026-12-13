@@ -1,0 +1,140 @@
+
+        /* 전체 화면 */
+        body {
+            margin: 0;
+            background-color: #f7f5f0;
+            color: #333333;
+            font-family: "Malgun Gothic", Arial, sans-serif;
+            line-height: 1.7;
+        }
+
+        /* 상단 */
+        header {
+            background-color: #e8e5dc;
+            text-align: center;
+            padding: 35px 20px;
+        }
+
+        header h1 {
+            margin: 0;
+        }
+
+        /* 본문 */
+        main {
+            max-width: 800px;
+            margin: 40px auto;
+            padding: 0 20px;
+        }
+
+        .step {
+            color: #625b4e;
+            font-weight: bold;
+        }
+
+        /* 입력 박스 */
+        article {
+            background-color: white;
+            border: 1px solid #dddddd;
+            border-radius: 12px;
+            padding: 30px;
+        }
+
+        /* 입력 항목 */
+        .form-group {
+            margin-bottom: 20px;
+        }
+
+        .form-group label {
+            display: block;
+            font-weight: bold;
+            margin-bottom: 7px;
+        }
+
+        /* 입력창 */
+        input, select, textarea {
+            width: 100%;
+            padding: 12px;
+            border: 1px solid #cccccc;
+            border-radius: 8px;
+            font-size: 15px;
+            box-sizing: border-box;
+            font-family: inherit;
+        }
+
+        input:focus,
+        select:focus,
+        textarea:focus {
+            outline: 2px solid #b8aa91;
+            outline-offset: 1px;
+        }
+
+        /* 필수 표시 */
+        .required {
+            color: #e53935;
+        }
+
+        /* 안내 문구 */
+        .help {
+            color: #777777;
+            font-size: 13px;
+        }
+
+        /* 버튼 */
+        .buttons {
+            text-align: center;
+            margin-top: 30px;
+        }
+
+        button {
+            padding: 13px 35px;
+            border: none;
+            border-radius: 8px;
+            font-size: 16px;
+            cursor: pointer;
+        }
+
+        .back {
+            background-color: #dddddd;
+            margin-right: 10px;
+        }
+
+        .next {
+            background-color: #625b4e;
+            color: white;
+        }
+
+        .next:hover {
+            background-color: #403a31;
+        }
+
+        @media (max-width: 600px) {
+            article {
+                padding: 20px;
+            }
+        }
+
+/* 단일 선택과 복수 선택 */
+#signupForm .choices {
+    min-width: 0;
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(min(125px, 100%), 1fr));
+    gap: 6px 10px;
+}
+.choices legend { font-weight: bold; padding: 0 6px; }
+.choices label {
+    display: flex;
+    gap: 9px;
+    align-items: center;
+    min-height: 38px;
+    margin: 0;
+    cursor: pointer;
+}
+.choices input {
+    flex: none;
+    width: 18px;
+    height: 18px;
+    margin: 0;
+    cursor: pointer;
+    accent-color: var(--accent);
+}
+.choices label:has(:checked) { color: var(--accent); }

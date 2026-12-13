@@ -1,0 +1,165 @@
+
+        /* 전체 화면 */
+        body {
+            margin: 0;
+            background-color: #f7f5f0;
+            color: #333333;
+            font-family: "Malgun Gothic", Arial, sans-serif;
+            line-height: 1.7;
+        }
+
+        /* 상단 */
+        header {
+            background-color: #e8e5dc;
+            text-align: center;
+            padding: 35px 20px;
+        }
+
+        header h1 {
+            margin: 0;
+        }
+
+        /* 본문 */
+        main {
+            max-width: 800px;
+            margin: 40px auto;
+            padding: 0 20px;
+        }
+
+        .step {
+            color: #625b4e;
+            font-weight: bold;
+        }
+
+        /* 약관 박스 */
+        .terms-box {
+            background-color: white;
+            border: 1px solid #cccccc;
+            border-radius: 12px;
+            padding: 30px;
+        }
+
+        /* 전체 동의 */
+        .all-agree {
+            font-size: 18px;
+            font-weight: bold;
+            padding-bottom: 20px;
+            border-bottom: 1px solid #dddddd;
+        }
+
+        /* 개별 약관 */
+        .term {
+            margin-top: 20px;
+        }
+
+        .term-row {
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            gap: 15px;
+        }
+
+        label {
+            cursor: pointer;
+        }
+
+        input[type="checkbox"] {
+            width: 20px;
+            height: 20px;
+            vertical-align: middle;
+            accent-color: #625b4e;
+        }
+
+        .required {
+            color: #e53935;
+        }
+
+        .optional {
+            color: #777777;
+        }
+
+        /* 약관 보기 */
+        details {
+            margin-top: 10px;
+        }
+
+        summary {
+            cursor: pointer;
+            color: #625b4e;
+            text-decoration: underline;
+            font-weight: bold;
+        }
+
+        /* 보기 버튼을 오른쪽에 배치 */
+        .view-button {
+            margin-left: auto;
+        }
+
+        .view-button summary {
+            list-style: none;
+            white-space: nowrap;
+        }
+
+        .view-button summary::-webkit-details-marker {
+            display: none;
+        }
+
+        /* 펼쳐지는 약관 내용 */
+        .terms-content {
+            background-color: #f7f7f7;
+            border: 1px solid #dddddd;
+            border-radius: 8px;
+            padding: 20px;
+            margin-top: 15px;
+            font-size: 14px;
+            max-height: 350px;
+            overflow-y: auto;
+        }
+
+        .terms-content h3 {
+            color: #625b4e;
+            margin-top: 25px;
+        }
+
+        .terms-content p {
+            margin-bottom: 15px;
+        }
+
+        /* 버튼 */
+        .buttons {
+            text-align: center;
+            margin-top: 30px;
+        }
+
+        button {
+            padding: 13px 35px;
+            border: none;
+            border-radius: 8px;
+            font-size: 16px;
+            cursor: pointer;
+        }
+
+        .next {
+            background-color: #625b4e;
+            color: white;
+        }
+
+        .next:hover {
+            background-color: #403a31;
+        }
+
+        .back {
+            background-color: #dddddd;
+            margin-right: 10px;
+        }
+
+        @media (max-width: 600px) {
+            .terms-box {
+                padding: 20px;
+            }
+
+            .term-row {
+                align-items: flex-start;
+            }
+        }
+    

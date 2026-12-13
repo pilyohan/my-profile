@@ -1,0 +1,248 @@
+<!DOCTYPE html>
+<html lang="ko">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>회원가입 - 1단계 약관동의</title>
+
+    <link rel="stylesheet" href="step1.css">
+<link rel="stylesheet" href="style.css">
+<script defer src="main.js"></script>
+<link rel="stylesheet" href="art.css">
+<link rel="stylesheet" href="glass.css">
+</head>
+
+<body>
+<nav class="menu" aria-label="주요 메뉴">
+    <a href="index.html">자기소개</a>
+    <a href="photo.html">사진</a>
+    <a href="basic.html">기본정보</a>
+    <a href="interest.html">관심사</a>
+    <a href="department.html">학과소개</a>
+    <a href="work.html">하는일(경력)</a>
+    <a href="timetable.html">시간표</a>
+    <a href="signup_step1.html" aria-current="page">회원가입</a>
+<a href="https://www.hansung.ac.kr/sites/hansung/index.do" target="_blank" rel="noopener">학교 홈페이지 ↗</a></nav>
+
+    <div class="signup"><div><header>
+        <h1>회원가입</h1>
+        <p>나의 프로필 홈페이지</p>
+    <ol class="progress"><li aria-current="step"><span>01</span>약관 동의</li><li><span>02</span>정보 입력</li><li><span>03</span>가입 완료</li></ol></header>
+
+    <main>
+<p class="demo">수업용 가입 체험입니다. 예시 정보만 입력해 주세요. 입력한 내용은 전송하거나 저장하지 않습니다.</p>
+
+        <p class="step">1단계 / 3단계</p>
+        <h2>약관동의</h2>
+
+        <form id="termsForm" method="dialog">
+        <section class="terms-box">
+
+            <!-- 전체 동의 -->
+            <div class="all-agree">
+                <label>
+                    <input type="checkbox" id="allAgree">
+                    모두 동의합니다.
+                </label>
+            </div>
+
+            <!-- 필수 약관 -->
+            <div class="term">
+                <label>
+                    <input type="checkbox"
+                           class="agree"
+                           id="requiredAgree" name="terms" required>
+                    나의 프로필 이용약관
+                    <span class="required">(필수)</span>
+                </label>
+            </div>
+
+            <!-- 선택 약관 -->
+            <div class="term">
+
+                <div class="term-row">
+                    <label>
+                        <input type="checkbox"
+                               class="agree"
+                               id="optionalAgree" name="privacy">
+                        개인정보 수집 및 이용 동의
+                        <span class="optional">(선택)</span>
+                    </label>
+
+                    <details class="view-button" id="privacyDetails">
+                        <summary>보기</summary>
+                    </details>
+                </div>
+
+                <!-- 개인정보 수집 및 이용 안내문 -->
+                <div class="terms-content"
+                     id="privacyContent"
+                     style="display: none;">
+
+                    <p>
+                        개인정보 보호법 제15조제1항제4호(계약 체결/이행)에 따라,
+                        아래와 같이 개인정보를 수집·이용합니다.
+                    </p>
+
+                    <p>
+                        나의프로필 회원가입 시 하나의 계정으로 전체
+                        <a href="profile.html">나의프로필 서비스</a>
+                        이용이 가능하며, 여기에는 나의프로필에서 제공하는
+                        개인 맞춤형 서비스가 포함됩니다.
+                    </p>
+
+                    <h3>1. 수집하는 개인정보 항목</h3>
+
+                    <p>
+                        <strong>회원 가입 시</strong><br>
+                        아이디, 비밀번호, 이름 생년월일, 성별,
+                        휴대전화번호, 이메일 주소(본인확인 이메일 주소 등록 시),
+                        프로필 정보(별명(등록하지 않은 경우 아이디 일부를
+                        마스킹하여 자동 입력), 프로필 사진)
+                    </p>
+
+
+                    <p>
+                        <strong>비밀번호 없이 로그인/회원 가입 시</strong><br>
+                        아이디, 이름, 생년월일, 휴대전화번호,
+                        비밀번호(다른 기기 이용을 위해 비밀번호를 입력하는 경우)
+                    </p>
+
+                    <p>
+                        <strong>회원가입 과정에서 본인 인증 완료 시</strong><br>
+                        연계정보(CI), 중복가입 확인정보(DI), 내외국인 정보
+                    </p>
+
+                    <p>
+                        <strong>서비스 이용 시</strong><br>
+                        IP주소, 쿠키, 서비스 이용 기록, 기기정보,
+                        위치정보, 이미지 및 음성 정보
+                        (이미지나 음성을 이용한 서비스를 이용하는 경우)
+                    </p>
+
+                    <p>
+                        <strong>만 14세 미만 아동 법정대리인 동의 시</strong><br>
+                        법정대리인의 정보(법정대리인의 이름,
+                        중복가입확인정보(DI), 휴대전화번호
+                        (아이핀 인증인 경우 아이핀 번호)
+                    </p>
+
+                    <p>
+                        위 내용 외에 개별 나의프로필 서비스 제공 과정에서
+                        개인정보 처리가 필요할 경우, 해당 서비스 이용자
+                        대상으로 개인정보를 추가로 수집ㆍ이용할 수 있으며,
+                        이에 대해서는 개인정보 처리방침에서 상세히
+                        공개하고 있습니다.
+                    </p>
+
+                    <h3>2. 수집 및 이용목적</h3>
+
+                    <p>
+                        <strong>회원 관리를 위하여 개인정보를 이용합니다.</strong><br>
+                        회원 가입 의사의 확인, 연령 확인 및 법정대리인 동의 진행,
+                        이용자 및 법정대리인의 본인 확인, 이용자 식별,
+                        회원탈퇴 의사의 확인 등 회원관리를 위하여
+                        개인정보를 이용합니다.
+                    </p>
+
+                    <p>
+                        <strong>이용자 보호 및 안전한 서비스 이용환경 구축을 위하여 개인정보를 이용합니다.</strong><br>
+                        법령 및 나의프로필 이용약관을 위반하는 회원에 대한
+                        이용 제한 조치, 부정 이용 행위를 포함하여 서비스의
+                        원활한 운영에 지장을 주는 행위 방지 및 제재,
+                        계정도용 및 부정거래 방지,
+                        보안ㆍ프라이버시ㆍ안전 측면에서 이용자가
+                        안심하고 이용할 수 있는 서비스 이용환경 구축을 위해
+                        개인정보를 이용합니다.
+                    </p>
+
+                    <p>
+                        <strong>서비스 제공과 운영을 위하여 개인정보를 이용합니다.</strong><br>
+                        약관 개정 등의 고지사항 전달, 분쟁조정을 위한 기록 보존,
+                        민원처리 등 서비스 운영을 위하여 개인정보를 이용합니다.
+                        또한 검색 결과를 포함한 기존 나의프로필 콘텐츠 및
+                        서비스(광고 포함) 제공을 위해 개인정보를 이용하며,
+                        이용자에게 유용한 이벤트 정보와 참여 기회 제공,
+                        마케팅·프로모션을 목적으로도 개인정보를 이용합니다.
+                        단, 마케팅·프로모션 과정에서의 개인정보 처리는
+                        필요할 경우, 관련 법령에 따라 이용자의 별도 동의를
+                        받고 진행합니다.
+                    </p>
+
+                    <p>
+                        <strong>유료 서비스 제공을 위하여 개인정보를 이용합니다.</strong><br>
+                        유료 서비스 제공에 따르는 본인인증,
+                        요금 결제 및 정산, 세금계산서 발행 등
+                        세법 상 필요한 제반 업무 처리,
+                        상품 및 서비스의 배송, 채권추심을 위하여
+                        개인정보를 이용합니다.
+                    </p>
+
+                    <p>
+                        <strong>서비스 개선, 기술 개발, 신규 서비스 요소의 발굴, 서비스 경험 향상을 위하여 개인정보를 이용합니다.</strong><br>
+                        기존에 제공 중인 서비스를 개선하고,
+                        더 나은 서비스를 제공하기 위한 기술 개발ㆍ
+                        신규 서비스 요소의 발굴 등을 위하여
+                        개인정보를 이용합니다.
+                        또한, 서비스 제공에 따른 효과 분석,
+                        그리고 서비스 품질 및 사용자 경험 향상을 위한
+                        목적으로 개인정보를 이용합니다.
+                    </p>
+
+                    <p>
+                        <strong>콘텐츠와 광고를 포함한 맞춤 서비스 제공을 위하여 개인정보를 이용합니다.</strong><br>
+                        개인정보 및 관심에 기반하여 이용자간 네트워크 형성을
+                        지원하며, 지인 및 관심사 등에 기반한 맞춤형 서비스를
+                        제공합니다. 맞춤 서비스 제공을 위하여 서비스 이용기록을
+                        분석하고 통계 처리를 하며, 분석 결과에 기반하여
+                        개인별로 유용한 맞춤 콘텐츠ㆍ서비스를 추천하고
+                        검색 결과를 제공합니다.
+                        또한 이용자에게 정보로서 가치있는 개인 맞춤 광고를
+                        제공 및 표시하는 데에 개인정보를 이용합니다.
+                    </p>
+
+                    <p>
+                        나의프로필 서비스 제공 및 개선,
+                        새로운 기술 개발과 신규 서비스 요소의 발굴,
+                        서비스 경험 향상, 개인 맞춤형 서비스(광고 포함)
+                        제공 등 나의프로필 서비스 전반에
+                        인공지능(AI) 기술이 적용되며,
+                        인공지능 기술 개발을 위하여 개인정보를 이용합니다.
+                    </p>
+
+                    <h3>3. 개인정보의 보유기간</h3>
+
+                    <p>
+                        나의프로필은 개인정보의 이용목적이 달성되면
+                        개인정보를 지체없이 파기하고 있습니다.
+                    </p>
+
+                </div>
+
+            </div>
+
+        </section>
+
+        <!-- 이동 버튼 -->
+        <div class="buttons">
+
+            <button type="button" class="back"
+                    onclick="location.href='profile.html'">
+                이전
+            </button>
+
+            <button type="submit" class="next">
+                다음 단계
+            </button>
+
+        </div>
+
+    </form>
+    </main></div><div class="visual lock" aria-hidden="true"></div></div>
+
+    <script src="step1.js"></script>
+
+</body>
+
+</html>

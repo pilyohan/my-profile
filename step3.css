@@ -1,0 +1,103 @@
+
+        /* 전체 화면 */
+        body {
+            margin: 0;
+            background-color: #f7f5f0;
+            color: #333333;
+            font-family: "Malgun Gothic", Arial, sans-serif;
+            line-height: 1.8;
+        }
+
+        /* 상단 */
+        header {
+            background-color: #e8e5dc;
+            text-align: center;
+            padding: 35px 20px;
+        }
+
+        header h1 {
+            margin: 0;
+        }
+
+        header p {
+            color: #666666;
+        }
+
+        /* 본문 */
+        main {
+            max-width: 800px;
+            margin: 40px auto;
+            padding: 0 20px;
+        }
+
+        .step {
+            color: #625b4e;
+            font-weight: bold;
+        }
+
+        /* 완료 카드 */
+        article {
+            background-color: white;
+            border: 1px solid #dddddd;
+            border-radius: 15px;
+            padding: 50px 30px;
+            text-align: center;
+            box-shadow: 0 3px 12px rgba(0,0,0,0.06);
+        }
+
+        /* 축하 아이콘 */
+        .success-icon {
+            font-size: 65px;
+            margin-bottom: 20px;
+        }
+
+        /* 환영 문구 */
+        article h2 {
+            color: #625b4e;
+            font-size: 28px;
+        }
+
+        article p {
+            font-size: 16px;
+            color: #555555;
+        }
+
+        .congratulations {
+            font-size: 20px;
+            font-weight: bold;
+            color: #625b4e;
+        }
+
+        /* 메인 이동 버튼 */
+        .home-button {
+            display: inline-block;
+            background-color: #625b4e;
+            color: white;
+            text-decoration: none;
+            padding: 14px 30px;
+            border-radius: 8px;
+            margin-top: 25px;
+            font-weight: bold;
+        }
+
+        .home-button:hover {
+            background-color: #403a31;
+        }
+
+        /* 하단 */
+        footer {
+            text-align: center;
+            padding: 25px;
+            color: #777777;
+        }
+
+        @media (max-width: 600px) {
+            article {
+                padding: 35px 20px;
+            }
+
+            article h2 {
+                font-size: 23px;
+            }
+        }
+    
